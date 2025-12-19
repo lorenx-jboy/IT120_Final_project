@@ -1,0 +1,10 @@
+0 AK-47
+1 Delton Sierra 316
+2 FN Minimi M249
+3 Glock 17
+4 H&K MP5 K-PDW
+5 Heckler & Koch HK416
+6 Model 870 Wingmaster
+7 Remington 700
+8 Revolver Smith & Wesson
+9 Steyr AUG
